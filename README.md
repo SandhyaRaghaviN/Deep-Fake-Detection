@@ -537,3 +537,5 @@ tests/                    pytest suite
 - **h5py / TensorFlow** have no Python 3.15 wheels; `pyfive==0.4.0 --no-deps` reads the Keras file.
 - Large ViT activation caches go to `%LOCALAPPDATA%\deepfake_research_cache` (override with
   `DEEPFAKE_CACHE_DIR`), outside the OneDrive-synced folder.
+#   D e e p - F a k e - D e t e c t i o n  
+ 
