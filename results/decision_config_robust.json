@@ -1,0 +1,58 @@
+{
+  "fitted_on": "mixed validation split (clean + one degraded copy per image)",
+  "target_selective_acc": 0.97,
+  "blur_min_acc": 0.85,
+  "disagree_conf": 0.75,
+  "min_side_px": 64,
+  "models": {
+    "mesonet": {
+      "temperature": 0.815339652240115
+    },
+    "vit": {
+      "temperature": 1.1268604642052238
+    }
+  },
+  "blur_threshold": 603.7703247070312,
+  "tau": 0.6,
+  "fusion": {
+    "target_selective_acc": 0.97,
+    "min_n": 60,
+    "global": {
+      "w_mesonet": 0.9,
+      "tau": 0.775,
+      "n_val": 3212
+    },
+    "regimes": {
+      "low_resolution": {
+        "w_mesonet": 0.45,
+        "tau": 0.905,
+        "n_val": 247
+      },
+      "blurry": {
+        "w_mesonet": 0.75,
+        "tau": 0.89,
+        "n_val": 529
+      },
+      "noisy": {
+        "w_mesonet": 0.95,
+        "tau": 0.69,
+        "n_val": 285
+      },
+      "jpeg": {
+        "w_mesonet": 0.95,
+        "tau": 0.835,
+        "n_val": 288
+      },
+      "low_light": {
+        "w_mesonet": 1.0,
+        "tau": 0.6,
+        "n_val": 181
+      },
+      "clean": {
+        "w_mesonet": 1.0,
+        "tau": 0.6,
+        "n_val": 1682
+      }
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "metadata_rows": 5352,
+  "metadata_columns": [
+    "id",
+    "fake_file",
+    "real_file",
+    "method",
+    "source_identity",
+    "target_face",
+    "label_fake",
+    "label_real"
+  ],
+  "methods": {
+    "inswapper_128": 5352
+  },
+  "label_columns_constant": true,
+  "pair_id_unique": true,
+  "real_file_unique": true,
+  "fake_file_unique": true,
+  "file_index_equals_pair_id": true,
+  "unique_target_faces": 5299,
+  "unique_source_identities": 5294,
+  "target_faces_used_more_than_once": 53,
+  "source_identities_used_more_than_once": 58,
+  "max_uses_of_one_source": 2,
+  "max_uses_of_one_target": 2,
+  "faces_used_as_both_source_and_target": 115,
+  "rows_with_source_equal_target": 0,
+  "files_on_disk": 10852,
+  "files_listed_not_on_disk": [],
+  "files_on_disk_not_listed": [
+    "fake/fake_04500.jpg",
+    "fake/fake_04501.jpg",
+    "fake/fake_04502.jpg",
+    "fake/fake_04503.jpg",
+    "fake/fake_04504.jpg",
+    "fake/fake_04505.jpg",
+    "fake/fake_04506.jpg",
+    "fake/fake_04507.jpg",
+    "fake/fake_04508.jpg",
+    "fake/fake_04509.jpg",
+    "fake/fake_04510.jpg",
+    "fake/fake_04511.jpg",
+    "fake/fake_04512.jpg",
+    "fake/fake_04513.jpg",
+    "fake/fake_04514.jpg",
+    "fake/fake_04515.jpg",
+    "fake/fake_04516.jpg",
+    "fake/fake_04517.jpg",
+    "fake/fake_04518.jpg",
+    "fake/fake_04519.jpg"
+  ],
+  "unreadable_or_corrupt": 0,
+  "unreadable_examples": [],
+  "formats": {
+    "JPEG": 10704
+  },
+  "modes": {
+    "RGB": 10704
+  },
+  "distinct_resolutions": 1,
+  "top_resolutions": {
+    "256x256": 10704
+  },
+  "width_by_class": {
+    "FAKE": {
+      "mean": 256.0,
+      "std": 0.0,
+      "min": 256.0,
+      "50%": 256.0,
+      "max": 256.0
+    },
+    "REAL": {
+      "mean": 256.0,
+      "std": 0.0,
+      "min": 256.0,
+      "50%": 256.0,
+      "max": 256.0
+    }
+  },
+  "height_by_class": {
+    "FAKE": {
+      "mean": 256.0,
+      "std": 0.0,
+      "min": 256.0,
+      "50%": 256.0,
+      "max": 256.0
+    },
+    "REAL": {
+      "mean": 256.0,
+      "std": 0.0,
+      "min": 256.0,
+      "50%": 256.0,
+      "max": 256.0
+    }
+  },
+  "file_bytes_by_class": {
+    "FAKE": {
+      "mean": 23468.14,
+      "std": 3301.49,
+      "min": 14730.0,
+      "50%": 23262.0,
+      "max": 41620.0
+    },
+    "REAL": {
+      "mean": 28799.41,
+      "std": 3937.13,
+      "min": 16696.0,
+      "50%": 28614.0,
+      "max": 50334.0
+    }
+  },
+  "mean_intensity_by_class": {
+    "FAKE": {
+      "mean": 112.25,
+      "std": 27.56,
+      "min": 24.22,
+      "50%": 111.09,
+      "max": 221.33
+    },
+    "REAL": {
+      "mean": 112.67,
+      "std": 27.73,
+      "min": 24.29,
+      "50%": 111.57,
+      "max": 222.61
+    }
+  },
+  "pairs_with_equal_real_fake_resolution": 5352,
+  "near_black_or_blank_images": 0,
+  "exact_duplicate_links": 53,
+  "near_duplicate_links_across_pairs": 100,
+  "near_duplicate_links_within_pair_real_vs_fake": 2012,
+  "near_duplicate_cross_pair_label_combos": {
+    "0-0": 53,
+    "0-1": 36,
+    "1-1": 11
+  },
+  "grouping_identity_only": {
+    "n_pairs": 5352,
+    "n_groups": 5126,
+    "largest_group_pairs": 3,
+    "groups_with_multiple_pairs": 209,
+    "pairs_in_multi_pair_groups": 435,
+    "duplicate_links": 0
+  },
+  "grouping_identity_plus_duplicates": {
+    "n_pairs": 5352,
+    "n_groups": 5126,
+    "largest_group_pairs": 3,
+    "groups_with_multiple_pairs": 209,
+    "pairs_in_multi_pair_groups": 435,
+    "duplicate_links": 153
+  },
+  "images_dropped_incomplete_pair": 0,
+  "leakage_check": {
+    "pairs_crossing_splits": 0,
+    "face_photos_crossing_splits": 0,
+    "groups_crossing_splits": 0,
+    "duplicate_links_crossing_splits": 0
+  },
+  "split_counts": {
+    "test": {
+      "FAKE": 803,
+      "REAL": 803,
+      "total": 1606,
+      "share_of_images": 0.15
+    },
+    "train": {
+      "FAKE": 3746,
+      "REAL": 3746,
+      "total": 7492,
+      "share_of_images": 0.6999
+    },
+    "val": {
+      "FAKE": 803,
+      "REAL": 803,
+      "total": 1606,
+      "share_of_images": 0.15
+    }
+  },
+  "split_seed": 42,
+  "runtime_seconds": 101.4
+}

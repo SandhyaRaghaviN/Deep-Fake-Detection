@@ -1,0 +1,7 @@
+{
+  "checkpoint": "vit_linear_probe_best.pt",
+  "stage": "linear_probe",
+  "val_loss": {
+    "linear_probe": 0.21114115417003632
+  }
+}

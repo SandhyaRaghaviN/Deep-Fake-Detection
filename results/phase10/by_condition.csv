@@ -1,0 +1,39 @@
+condition,system,coverage,selective_acc,error_rate,real_called_fake,fake_called_real,uncertain,aurc
+clean,"S3 mean fusion, global tau",0.8625,0.9710144927536232,0.025,0.0,0.05,0.1375,0.006067823699031826
+clean,S4+ proposed + blur gate + disagreement (app),0.925,0.972972972972973,0.025,0.0,0.05,0.075,0.007095581960544861
+gaussian_blur:mild,"S3 mean fusion, global tau",0.65,0.6730769230769231,0.2125,0.425,0.0,0.35,0.2485415190865095
+gaussian_blur:mild,S4+ proposed + blur gate + disagreement (app),0.125,0.5,0.0625,0.125,0.0,0.875,0.3019419872973699
+gaussian_blur:moderate,"S3 mean fusion, global tau",0.5,0.55,0.225,0.45,0.0,0.5,0.36974232034508103
+gaussian_blur:moderate,S4+ proposed + blur gate + disagreement (app),0.0,,0.0,0.0,0.0,1.0,0.44523009007936903
+gaussian_blur:severe,"S3 mean fusion, global tau",0.2625,0.5714285714285714,0.1125,0.175,0.05,0.7375,0.4191963502000524
+gaussian_blur:severe,S4+ proposed + blur gate + disagreement (app),0.0,,0.0,0.0,0.0,1.0,0.4529612294668204
+gaussian_noise:mild,"S3 mean fusion, global tau",0.7375,0.9152542372881356,0.0625,0.0,0.125,0.2625,0.044695788318368714
+gaussian_noise:mild,S4+ proposed + blur gate + disagreement (app),0.8,0.90625,0.075,0.0,0.15,0.2,0.03994235484829586
+gaussian_noise:moderate,"S3 mean fusion, global tau",0.65,0.9615384615384616,0.025,0.0,0.05,0.35,0.053642420877516306
+gaussian_noise:moderate,S4+ proposed + blur gate + disagreement (app),0.7,0.9642857142857143,0.025,0.0,0.05,0.3,0.04635081430396158
+gaussian_noise:severe,"S3 mean fusion, global tau",0.4,0.9375,0.025,0.0,0.05,0.6,0.10577347821082687
+gaussian_noise:severe,S4+ proposed + blur gate + disagreement (app),0.325,0.8846153846153846,0.0375,0.025,0.05,0.675,0.09488056296096474
+jpeg_compression:mild,"S3 mean fusion, global tau",0.7375,0.9661016949152542,0.025,0.0,0.05,0.2625,0.017604906263642632
+jpeg_compression:mild,S4+ proposed + blur gate + disagreement (app),0.7625,0.9672131147540983,0.025,0.0,0.05,0.2375,0.01613390818226468
+jpeg_compression:moderate,"S3 mean fusion, global tau",0.6875,0.9818181818181818,0.0125,0.0,0.025,0.3125,0.02558644984088444
+jpeg_compression:moderate,S4+ proposed + blur gate + disagreement (app),0.6875,0.9636363636363636,0.025,0.0,0.05,0.3125,0.02840508739595743
+jpeg_compression:severe,"S3 mean fusion, global tau",0.55,0.9545454545454546,0.025,0.025,0.025,0.45,0.038354375922818464
+jpeg_compression:severe,S4+ proposed + blur gate + disagreement (app),0.6,0.9791666666666666,0.0125,0.0,0.025,0.4,0.04171227143197341
+downscale:mild,"S3 mean fusion, global tau",0.475,0.7894736842105263,0.1,0.2,0.0,0.525,0.19701308064766967
+downscale:mild,S4+ proposed + blur gate + disagreement (app),0.0625,1.0,0.0,0.0,0.0,0.9375,0.1898453907739496
+downscale:moderate,"S3 mean fusion, global tau",0.2625,0.7142857142857143,0.075,0.15,0.0,0.7375,0.312975491700015
+downscale:moderate,S4+ proposed + blur gate + disagreement (app),0.0,,0.0,0.0,0.0,1.0,0.2947889207994671
+downscale:severe,"S3 mean fusion, global tau",0.1375,0.6363636363636364,0.05,0.025,0.075,0.8625,0.41614226907436497
+downscale:severe,S4+ proposed + blur gate + disagreement (app),0.0,,0.0,0.0,0.0,1.0,0.41135440040124055
+brightness:mild,"S3 mean fusion, global tau",0.85,1.0,0.0,0.0,0.0,0.15,0.004969175072038852
+brightness:mild,S4+ proposed + blur gate + disagreement (app),0.875,0.9857142857142858,0.0125,0.0,0.025,0.125,0.005750953522699892
+brightness:moderate,"S3 mean fusion, global tau",0.7625,1.0,0.0,0.0,0.0,0.2375,0.0071736394065948905
+brightness:moderate,S4+ proposed + blur gate + disagreement (app),0.675,1.0,0.0,0.0,0.0,0.325,0.003956439160601658
+brightness:severe,"S3 mean fusion, global tau",0.675,0.9814814814814815,0.0125,0.0,0.025,0.325,0.016465562380238413
+brightness:severe,S4+ proposed + blur gate + disagreement (app),0.2125,0.9411764705882353,0.0125,0.025,0.0,0.7875,0.009588754743126943
+contrast:mild,"S3 mean fusion, global tau",0.85,1.0,0.0,0.0,0.0,0.15,0.0029303049693501894
+contrast:mild,S4+ proposed + blur gate + disagreement (app),0.9,0.9861111111111112,0.0125,0.0,0.025,0.1,0.003301217012118267
+contrast:moderate,"S3 mean fusion, global tau",0.8,1.0,0.0,0.0,0.0,0.2,0.0042771378851494
+contrast:moderate,S4+ proposed + blur gate + disagreement (app),0.7,1.0,0.0,0.0,0.0,0.3,0.0030464765641939192
+contrast:severe,"S3 mean fusion, global tau",0.6125,1.0,0.0,0.0,0.0,0.3875,0.011269836421643586
+contrast:severe,S4+ proposed + blur gate + disagreement (app),0.125,0.9,0.0125,0.025,0.0,0.875,0.029824881868726782

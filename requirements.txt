@@ -1,0 +1,25 @@
+# Deepfake Image Detection & Analysis System
+# Tested with Python 3.15 on Windows 11 (CPU only).
+#
+# CPU-only PyTorch (smaller download). Install it first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# Windows: PyTorch also needs the Microsoft Visual C++ 2015-2022 Redistributable (x64).
+# Python 3.15 on Windows: set PYYAML_FORCE_LIBYAML=0 before installing so PyYAML
+# (required by transformers) installs without a C compiler.
+
+torch>=2.6
+transformers>=4.45
+streamlit>=1.50
+# OpenCV 5 removed the Haar Cascade API from the main package, so stay on 4.x.
+opencv-python-headless>=4.9,<5
+numpy>=2.0
+pandas>=2.2
+pillow>=11.0
+plotly>=6.0
+matplotlib>=3.9
+scikit-learn>=1.5
+scipy>=1.11
+pytest>=8.0
+# Official MesoNet weights are Keras HDF5. h5py has no Python 3.15 wheel, so a pure-Python reader
+# is used. Install separately WITHOUT dependencies (newer pyfive pulls numcodecs, which fails to build):
+#   pip install "pyfive==0.4.0" --no-deps

@@ -1,0 +1,12 @@
+[
+  "01_dataset_distribution.png",
+  "02_original_vs_degraded.png",
+  "03_accuracy_mesonet_vs_vit.png",
+  "04_f1_comparison.png",
+  "05_accuracy_by_degradation.png",
+  "06_accuracy_by_severity.png",
+  "07_fixed_vs_adaptive.png",
+  "08_confusion_matrices.png",
+  "09_decision_distribution.png",
+  "10_coverage_vs_selective_acc.png"
+]

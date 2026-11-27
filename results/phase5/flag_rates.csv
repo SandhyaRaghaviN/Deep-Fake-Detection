@@ -1,0 +1,20 @@
+degradation,level,(no flag),noisy,bright,blurry,dark,low_contrast,jpeg_artifacts,low_resolution
+original,none,0.95,0.012,0.005,0.015,0.015,0.008,0.005,0.0
+gaussian_blur,mild,0.105,0.0,0.005,0.895,0.015,0.018,0.0,0.0
+gaussian_blur,moderate,0.0,0.0,0.005,1.0,0.015,0.02,0.0,0.0
+gaussian_blur,severe,0.0,0.0,0.005,1.0,0.015,0.02,0.0,0.0
+gaussian_noise,mild,0.0,0.99,0.005,0.0,0.015,0.008,0.0,0.0
+gaussian_noise,moderate,0.0,1.0,0.005,0.0,0.015,0.008,0.0,0.0
+gaussian_noise,severe,0.0,1.0,0.005,0.0,0.01,0.005,0.0,0.0
+jpeg_compression,mild,0.0,0.0,0.005,0.022,0.015,0.008,1.0,0.0
+jpeg_compression,moderate,0.0,0.0,0.005,0.03,0.015,0.008,1.0,0.0
+jpeg_compression,severe,0.0,0.0,0.005,0.002,0.015,0.008,1.0,0.0
+downscale,mild,0.0,0.008,0.005,0.0,0.015,0.01,0.032,1.0
+downscale,moderate,0.0,0.01,0.005,0.0,0.015,0.018,0.07,1.0
+downscale,severe,0.0,0.085,0.005,0.0,0.015,0.018,0.182,1.0
+brightness,mild,0.712,0.0,0.0,0.1,0.078,0.175,0.01,0.0
+brightness,moderate,0.125,0.0,0.0,0.382,0.35,0.788,0.012,0.0
+brightness,severe,0.0,0.0,0.0,0.882,0.98,1.0,0.018,0.0
+contrast,mild,0.75,0.0,0.005,0.1,0.015,0.175,0.008,0.0
+contrast,moderate,0.152,0.0,0.005,0.382,0.015,0.788,0.008,0.0
+contrast,severe,0.0,0.0,0.005,0.882,0.015,1.0,0.018,0.0

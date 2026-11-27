@@ -1,0 +1,84 @@
+# The repository holds only the code the project uses, plus the small files that code
+# needs to run (trained weights, calibration configs, the split, and the result files
+# the Streamlit app displays). Everything else stays local.
+
+# Datasets (download separately; see README "Quick start")
+data/Deepfake_Dataset/
+data/external/
+*.mp4
+*.avi
+
+# Reports, documents and report-building helpers (kept locally, not in the repo)
+reports/
+docs/
+*.docx
+*.pdf
+*.zip
+scripts/build_report_docx.py
+scripts/finalize_report.ps1
+scripts/report_figures.py
+scripts/report_screenshots.py
+scripts/report_testcases.py
+scripts/write_results.py
+
+# Pair-matched (Phase A) outputs: regenerate with scripts/phaseA_run.py
+results_p4/
+weights/checkpoints_p4/
+
+# Upstream MesoNet repository files not used by this code (the weights, licence,
+# notice and sample images are kept)
+weights/mesonet_official/classifiers.py
+weights/mesonet_official/example.py
+weights/mesonet_official/pipeline.py
+weights/mesonet_official/README.md
+
+# results/: only the files the app reads are tracked; everything else is regenerable
+results/**
+!results/**/
+!results/decision_config.json
+!results/decision_config_robust.json
+!results/quality_thresholds.json
+!results/figures/*.png
+!results/figures/figures_index.json
+!results/phase1/dataset_report.json
+!results/phase2/finetune_mesonet_history.csv
+!results/phase2/mesonet_verification.json
+!results/phase2/metrics_mesonet_pretrained.json
+!results/phase2/metrics_mesonet_finetuned.json
+!results/phase3/threshold_report.json
+!results/phase5/flag_rates.csv
+!results/phase5/pipeline_timing.json
+!results/phase6/adaptive_ops.csv
+!results/phase6/comparisons.csv
+!results/phase6/metrics_by_condition.csv
+!results/phase6/quality_vs_performance.csv
+!results/phase6/summary.json
+!results/phase6/system_metrics.csv
+!results/phase6/timing_chunks.csv
+!results/phase7/history_linear_probe.csv
+!results/phase7/metrics_vit.json
+!results/phase7/vit_selection.json
+!results/phase9/system_test_by_condition.csv
+!results/phase10/bootstrap.csv
+!results/phase10/by_condition.csv
+!results/phase10/by_regime.csv
+!results/phase10/summary.json
+!results/phase10/systems.csv
+
+# Python / tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+.claude/
+
+# Large regenerable caches (normally under %LOCALAPPDATA%\deepfake_research_cache)
+*.npy
+*.npz
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.vscode/

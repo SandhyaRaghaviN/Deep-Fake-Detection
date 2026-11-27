@@ -1,0 +1,21 @@
+{
+  "target_coverage": 0.8,
+  "tau_floor": 0.6,
+  "quality_max_residual_flags": 2,
+  "min_side_px": 64,
+  "fitted_on": "clean validation split",
+  "models": {
+    "mesonet_pretrained": {
+      "temperature": 2.5948502787431735,
+      "tau": 0.6
+    },
+    "mesonet_finetuned": {
+      "temperature": 1.1707799137227795,
+      "tau": 0.9966859629344627
+    },
+    "vit": {
+      "temperature": 0.9631554046281796,
+      "tau": 0.8429365920234345
+    }
+  }
+}

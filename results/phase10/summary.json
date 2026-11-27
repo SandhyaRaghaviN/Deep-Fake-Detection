@@ -1,0 +1,254 @@
+{
+  "n_predictions": 1520,
+  "n_images": 80,
+  "n_pairs": 40,
+  "global_taus": {
+    "S1": 0.815,
+    "S2": 0.955,
+    "S3": 0.705,
+    "A1": 0.73
+  },
+  "fusion": {
+    "target_selective_acc": 0.97,
+    "min_n": 60,
+    "global": {
+      "w_mesonet": 0.9,
+      "tau": 0.775,
+      "n_val": 3212
+    },
+    "regimes": {
+      "low_resolution": {
+        "w_mesonet": 0.45,
+        "tau": 0.905,
+        "n_val": 247
+      },
+      "blurry": {
+        "w_mesonet": 0.75,
+        "tau": 0.89,
+        "n_val": 529
+      },
+      "noisy": {
+        "w_mesonet": 0.95,
+        "tau": 0.69,
+        "n_val": 285
+      },
+      "jpeg": {
+        "w_mesonet": 0.95,
+        "tau": 0.835,
+        "n_val": 288
+      },
+      "low_light": {
+        "w_mesonet": 1.0,
+        "tau": 0.6,
+        "n_val": 181
+      },
+      "clean": {
+        "w_mesonet": 1.0,
+        "tau": 0.6,
+        "n_val": 1682
+      }
+    }
+  },
+  "systems": [
+    {
+      "system": "S1 MesoNet robust",
+      "coverage": 0.5625,
+      "selective_acc": 0.9216374269005848,
+      "error_rate": 0.04407894736842105,
+      "real_called_fake": 0.06973684210526315,
+      "fake_called_real": 0.018421052631578946,
+      "uncertain": 0.4375,
+      "aurc": 0.07835563272736308
+    },
+    {
+      "system": "S2 ViT robust",
+      "coverage": 0.18026315789473685,
+      "selective_acc": 0.9416058394160584,
+      "error_rate": 0.010526315789473684,
+      "real_called_fake": 0.018421052631578946,
+      "fake_called_real": 0.002631578947368421,
+      "uncertain": 0.8197368421052632,
+      "aurc": 0.1383899687714109
+    },
+    {
+      "system": "S3 mean fusion, global tau",
+      "coverage": 0.6032894736842105,
+      "selective_acc": 0.9138495092693566,
+      "error_rate": 0.05197368421052632,
+      "real_called_fake": 0.07631578947368421,
+      "fake_called_real": 0.02763157894736842,
+      "uncertain": 0.39671052631578946,
+      "aurc": 0.07030443246344553
+    },
+    {
+      "system": "A1 regime weights, global tau",
+      "coverage": 0.6131578947368421,
+      "selective_acc": 0.9227467811158798,
+      "error_rate": 0.04736842105263158,
+      "real_called_fake": 0.06447368421052632,
+      "fake_called_real": 0.030263157894736843,
+      "uncertain": 0.3868421052631579,
+      "aurc": 0.06423074947770961
+    },
+    {
+      "system": "A2 mean fusion, regime tau",
+      "coverage": 0.5052631578947369,
+      "selective_acc": 0.9609375,
+      "error_rate": 0.019736842105263157,
+      "real_called_fake": 0.011842105263157895,
+      "fake_called_real": 0.02763157894736842,
+      "uncertain": 0.49473684210526314,
+      "aurc": 0.07030443246344553
+    },
+    {
+      "system": "S4 degradation-aware fusion (proposed)",
+      "coverage": 0.5184210526315789,
+      "selective_acc": 0.9555837563451777,
+      "error_rate": 0.023026315789473683,
+      "real_called_fake": 0.017105263157894738,
+      "fake_called_real": 0.02894736842105263,
+      "uncertain": 0.48157894736842105,
+      "aurc": 0.06423074947770961
+    },
+    {
+      "system": "S4+ proposed + blur gate + disagreement (app)",
+      "coverage": 0.44605263157894737,
+      "selective_acc": 0.9601769911504425,
+      "error_rate": 0.017763157894736842,
+      "real_called_fake": 0.010526315789473684,
+      "fake_called_real": 0.025,
+      "uncertain": 0.5539473684210526,
+      "aurc": 0.06423074947770961
+    }
+  ],
+  "bootstrap": [
+    {
+      "comparison": "S4 - S1",
+      "metric": "coverage",
+      "diff": -0.044078947368421106,
+      "ci_low": -0.06513157894736843,
+      "ci_high": -0.021710526315789513,
+      "significant": true
+    },
+    {
+      "comparison": "S4 - S1",
+      "metric": "error_rate",
+      "diff": -0.021052631578947368,
+      "ci_low": -0.03223684210526316,
+      "ci_high": -0.009868421052631578,
+      "significant": true
+    },
+    {
+      "comparison": "S4 - S1",
+      "metric": "aurc",
+      "diff": -0.01412488324965347,
+      "ci_low": -0.019472692933974557,
+      "ci_high": -0.009303503170522687,
+      "significant": true
+    },
+    {
+      "comparison": "S4 - S2",
+      "metric": "coverage",
+      "diff": 0.33815789473684205,
+      "ci_low": 0.2809046052631579,
+      "ci_high": 0.3907894736842105,
+      "significant": true
+    },
+    {
+      "comparison": "S4 - S2",
+      "metric": "error_rate",
+      "diff": 0.012499999999999999,
+      "ci_low": -0.0013157894736842111,
+      "ci_high": 0.028289473684210524,
+      "significant": false
+    },
+    {
+      "comparison": "S4 - S2",
+      "metric": "aurc",
+      "diff": -0.0741592192937013,
+      "ci_low": -0.10096132400128266,
+      "ci_high": -0.0485157647951799,
+      "significant": true
+    },
+    {
+      "comparison": "S4 - S3",
+      "metric": "coverage",
+      "diff": -0.08486842105263159,
+      "ci_low": -0.12565789473684208,
+      "ci_high": -0.043421052631578916,
+      "significant": true
+    },
+    {
+      "comparison": "S4 - S3",
+      "metric": "error_rate",
+      "diff": -0.028947368421052635,
+      "ci_low": -0.043421052631578944,
+      "ci_high": -0.01577302631578956,
+      "significant": true
+    },
+    {
+      "comparison": "S4 - S3",
+      "metric": "aurc",
+      "diff": -0.00607368298573592,
+      "ci_low": -0.014552992045661127,
+      "ci_high": 0.0022831082296191885,
+      "significant": false
+    },
+    {
+      "comparison": "S4 - A1",
+      "metric": "coverage",
+      "diff": -0.09473684210526323,
+      "ci_low": -0.11578947368421055,
+      "ci_high": -0.0736842105263158,
+      "significant": true
+    },
+    {
+      "comparison": "S4 - A1",
+      "metric": "error_rate",
+      "diff": -0.024342105263157898,
+      "ci_low": -0.03355263157894737,
+      "ci_high": -0.014473684210526316,
+      "significant": true
+    },
+    {
+      "comparison": "S4 - A1",
+      "metric": "aurc",
+      "diff": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "significant": false
+    },
+    {
+      "comparison": "S4 - A2",
+      "metric": "coverage",
+      "diff": 0.013157894736842035,
+      "ci_low": -0.00460526315789467,
+      "ci_high": 0.03026315789473688,
+      "significant": false
+    },
+    {
+      "comparison": "S4 - A2",
+      "metric": "error_rate",
+      "diff": 0.003289473684210526,
+      "ci_low": -0.005263157894736841,
+      "ci_high": 0.01118421052631579,
+      "significant": false
+    },
+    {
+      "comparison": "S4 - A2",
+      "metric": "aurc",
+      "diff": -0.00607368298573592,
+      "ci_low": -0.013912785924263928,
+      "ci_high": 0.0026947174932251505,
+      "significant": false
+    }
+  ],
+  "test_regime_counts": {
+    "blurry": 446,
+    "noisy": 240,
+    "low_resolution": 240,
+    "jpeg": 236,
+    "clean": 218,
+    "low_light": 140
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "weights_file": "weights\\mesonet_official\\Meso4_DF.h5",
+  "sha256": "036ED30D04FFD9C7506F825B97C86AA64915F5818931DA96817B169AAD790AF5",
+  "sha256_matches_download": true,
+  "load": {
+    "source": "C:\\Users\\exper\\OneDrive\\Desktop\\Deep fake detection\\weights\\mesonet_official\\Meso4_DF.h5",
+    "tensors": 28,
+    "values_in_file": 28073,
+    "values_in_model": 28073,
+    "layers": {
+      "conv": [
+        "conv2d_5",
+        "conv2d_6",
+        "conv2d_7",
+        "conv2d_8"
+      ],
+      "bn": [
+        "batch_normalization_5",
+        "batch_normalization_6",
+        "batch_normalization_7",
+        "batch_normalization_8"
+      ],
+      "dense": [
+        "dense_3",
+        "dense_4"
+      ]
+    }
+  },
+  "port_vs_reference_max_abs_diff": 7.416071935439916e-07,
+  "port_vs_reference_images": 12,
+  "official_sample_images": [
+    {
+      "image": "test_images/df/df00204.jpg",
+      "folder_label": "FAKE (df)",
+      "sigmoid_output": 0.0482,
+      "reference_output": 0.0482,
+      "fake_score": 0.9518
+    },
+    {
+      "image": "test_images/df/df01254.jpg",
+      "folder_label": "FAKE (df)",
+      "sigmoid_output": 0.0253,
+      "reference_output": 0.0253,
+      "fake_score": 0.9747
+    },
+    {
+      "image": "test_images/real/real00240.jpg",
+      "folder_label": "REAL",
+      "sigmoid_output": 0.9897,
+      "reference_output": 0.9897,
+      "fake_score": 0.0103
+    },
+    {
+      "image": "test_images/real/real00772.jpg",
+      "folder_label": "REAL",
+      "sigmoid_output": 0.9966,
+      "reference_output": 0.9966,
+      "fake_score": 0.0034
+    }
+  ],
+  "label_convention": "sigmoid output = score for REAL (Keras flow_from_directory: 'df'->0, 'real'->1); fake_score = 1 - output"
+}
